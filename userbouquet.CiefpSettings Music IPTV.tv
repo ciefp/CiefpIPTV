@@ -1,4 +1,6 @@
 #NAME CiefpSettings Music IPTV
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//radioclubdj.pro/stream/tv.m3u8:RADIO%20CLUB%20DJ%20TV
+#DESCRIPTION RADIO CLUB DJ TV
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//stream.mediawork.cz/retrotv/smil%3aretrotv2.smil/playlist.m3u8:RetroMusicTV
 #DESCRIPTION RetroMusicTV
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//ocko-live.ssl.cdn.cra.cz/channels/ocko/playlist.m3u8:Óčko (540p)
